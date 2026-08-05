@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EtsyMate AI - Etsy Listing Generator</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    margin:0;
+    background:#f7f7f7;
+    color:#333;
+}
+
+.container{
+    max-width:500px;
+    margin:auto;
+    padding:20px;
+}
+
+.logo{
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+.logo span{
+    color:#f1641e;
+}
+
+.hero{
+    text-align:center;
+    margin-top:20px;
+}
+
+.hero h1{
+    font-size:30px;
+}
+
+.hero p{
+    color:#666;
+    line-height:1.6;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-top:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+input,select{
+    width:100%;
+    padding:14px;
+    margin-top:10px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+}
+
+button{
+    width:100%;
+    margin-top:15px;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#f1641e;
+    color:white;
+    font-size:18px;
+}
+
+.result{
+    margin-top:20px;
+    background:#fff8f2;
+    padding:15px;
+    border-radius:10px;
+}
+
+.footer{
+    text-align:center;
+    margin:30px;
+    color:#888;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">
+🛍️ Etsy<span>Mate</span> AI
+</div>
+
+
+<div class="hero">
+
+<h1>Create Better Etsy Listings With AI</h1>
+
+<p>
+Generate SEO-friendly titles, keywords and descriptions for your Etsy products in seconds.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<label>Product Name</label>
+
+<input id="product" 
+placeholder="Example: Handmade ceramic mug">
+
+
+<label>Category</label>
+
+<select>
+<option>Jewelry</option>
+<option>Home Decor</option>
+<option>Clothing</option>
+<option>Digital Product</option>
+<option>Other</option>
+</select>
+
+
+<button onclick="generate()">
+Generate Free Listing
+</button>
+
+
+<div id="result"></div>
+
+
+</div>
+
+
+<div class="footer">
+© 2026 EtsyMate AI
+</div>
+
+
+</div>
+
+
+<script>
+
+function generate(){
+
+let product=document.getElementById("product").value;
+
+
+if(product==""){
+alert("Please enter a product name");
+return;
+}
+
+
+document.getElementById("result").innerHTML=
+
+`
+<div class="result">
+
+<h3>✨ AI Generated Title</h3>
+
+<p>
+Handmade ${product}, Unique Gift Idea, Premium Quality Product
+</p>
+
+
+<h3>🔍 SEO Keywords</h3>
+
+<p>
+${product}, handmade gift, Etsy shop, unique design, best seller
+</p>
+
+
+<h3>📝 Description</h3>
+
+<p>
+Discover this beautiful handmade ${product}. 
+Perfect for gifts and everyday use. 
+Created with care and attention to detail.
+</p>
+
+</div>
+`;
+
+}
+
+</script>
+
+
+</body>
+</html>
