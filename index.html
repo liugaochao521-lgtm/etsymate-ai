@@ -1,203 +1,222 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>EtsyMate AI - Etsy Listing Generator</title>
-
-<style>
-*{
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
-}
-
-body{
-    margin:0;
-    background:#f7f7f7;
-    color:#333;
-}
-
-.container{
-    max-width:500px;
-    margin:auto;
-    padding:20px;
-}
-
-.logo{
-    text-align:center;
-    font-size:28px;
-    font-weight:bold;
-    margin-top:20px;
-}
-
-.logo span{
-    color:#f1641e;
-}
-
-.hero{
-    text-align:center;
-    margin-top:20px;
-}
-
-.hero h1{
-    font-size:30px;
-}
-
-.hero p{
-    color:#666;
-    line-height:1.6;
-}
-
-.card{
-    background:white;
-    padding:20px;
-    border-radius:15px;
-    margin-top:20px;
-    box-shadow:0 5px 20px rgba(0,0,0,0.08);
-}
-
-input,select{
-    width:100%;
-    padding:14px;
-    margin-top:10px;
-    border:1px solid #ddd;
-    border-radius:10px;
-    font-size:16px;
-}
-
-button{
-    width:100%;
-    margin-top:15px;
-    padding:15px;
-    border:none;
-    border-radius:10px;
-    background:#f1641e;
-    color:white;
-    font-size:18px;
-}
-
-.result{
-    margin-top:20px;
-    background:#fff8f2;
-    padding:15px;
-    border-radius:10px;
-}
-
-.footer{
-    text-align:center;
-    margin:30px;
-    color:#888;
-}
-</style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="EtsyMate AI helps Etsy sellers generate product titles, keywords, and descriptions in seconds."
+  >
+  <title>EtsyMate AI | Listing Copy Generator for Etsy Sellers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
+  <header class="site-header">
+    <div class="wrapper nav">
+      <a href="#top" class="logo" aria-label="EtsyMate AI home">EtsyMate AI</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#generator">Generator</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#footer">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<div class="container">
+  <main id="top">
+    <section class="hero">
+      <div class="wrapper hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Built for Etsy sellers</span>
+          <h1>Generate polished Etsy titles, keywords, and descriptions with AI.</h1>
+          <p class="hero-text">
+            EtsyMate AI turns a simple product idea into listing copy that is clear,
+            search-friendly, and ready to publish from your phone or laptop.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#generator">Try the Generator</a>
+            <a class="button button-secondary" href="#pricing">View Pricing</a>
+          </div>
+          <ul class="hero-points" aria-label="Key benefits">
+            <li>Fast title ideas for more clicks</li>
+            <li>Keyword suggestions for better visibility</li>
+            <li>Descriptions written in a clear sales tone</li>
+          </ul>
+        </div>
 
-<div class="logo">
-🛍️ Etsy<span>Mate</span> AI
-</div>
+        <div class="hero-card">
+          <p class="mini-label">Sample output</p>
+          <h2>Boho Wall Art Print, Neutral Decor Poster, Minimalist Printable Gift</h2>
+          <div class="preview-tags">
+            <span>boho wall art</span>
+            <span>neutral printable</span>
+            <span>gift for new home</span>
+          </div>
+          <p class="preview-copy">
+            Create a warm, modern vibe with this printable boho wall art. Designed for
+            stylish interiors and easy at-home printing, it is a thoughtful decor piece
+            for bedrooms, offices, and housewarming gifts.
+          </p>
+        </div>
+      </div>
+    </section>
 
+    <section class="generator-section" id="generator">
+      <div class="wrapper">
+        <div class="section-heading">
+          <span class="eyebrow">Listing generator</span>
+          <h2>Create listing copy in one place</h2>
+          <p>
+            Add your product details once, then generate a title, keyword ideas, and a
+            description instantly.
+          </p>
+        </div>
 
-<div class="hero">
+        <div class="generator-layout">
+          <form class="generator-form" id="generator-form">
+            <label for="product-name">Product name</label>
+            <input
+              id="product-name"
+              name="product-name"
+              type="text"
+              placeholder="Example: Handmade ceramic coffee mug"
+              required
+            >
 
-<h1>Create Better Etsy Listings With AI</h1>
+            <label for="product-category">Category</label>
+            <select id="product-category" name="product-category">
+              <option value="Home Decor">Home Decor</option>
+              <option value="Jewelry">Jewelry</option>
+              <option value="Clothing">Clothing</option>
+              <option value="Art Prints">Art Prints</option>
+              <option value="Digital Products">Digital Products</option>
+              <option value="Gifts">Gifts</option>
+            </select>
 
-<p>
-Generate SEO-friendly titles, keywords and descriptions for your Etsy products in seconds.
-</p>
+            <label for="product-style">Style or audience</label>
+            <input
+              id="product-style"
+              name="product-style"
+              type="text"
+              placeholder="Example: rustic kitchen, gift for coffee lovers"
+            >
 
-</div>
+            <button class="button button-primary button-full" type="submit">
+              Generate Listing Copy
+            </button>
+            <p class="form-note">No signup needed for this demo.</p>
+          </form>
 
+          <div class="results-grid" aria-live="polite">
+            <article class="result-card">
+              <div class="result-head">
+                <h3>Product title generator</h3>
+                <button class="ghost-button" type="button" data-copy-target="title-output">
+                  Copy
+                </button>
+              </div>
+              <p id="title-output" class="result-output">
+                Enter a product and generate a title.
+              </p>
+            </article>
 
-<div class="card">
+            <article class="result-card">
+              <div class="result-head">
+                <h3>Keyword generator</h3>
+                <button class="ghost-button" type="button" data-copy-target="keyword-output">
+                  Copy
+                </button>
+              </div>
+              <p id="keyword-output" class="result-output">
+                Your Etsy keyword suggestions will appear here.
+              </p>
+            </article>
 
-<label>Product Name</label>
+            <article class="result-card">
+              <div class="result-head">
+                <h3>Description generator</h3>
+                <button class="ghost-button" type="button" data-copy-target="description-output">
+                  Copy
+                </button>
+              </div>
+              <p id="description-output" class="result-output">
+                Your product description will appear here.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<input id="product" 
-placeholder="Example: Handmade ceramic mug">
+    <section class="pricing-section" id="pricing">
+      <div class="wrapper">
+        <div class="section-heading">
+          <span class="eyebrow">Simple pricing</span>
+          <h2>Choose the plan that fits your shop</h2>
+          <p>Start free, then upgrade when you need more listings and faster workflows.</p>
+        </div>
 
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <p class="plan-name">Starter</p>
+            <h3>Free</h3>
+            <p class="plan-copy">For new sellers testing better listing copy.</p>
+            <ul class="plan-features">
+              <li>10 generations per day</li>
+              <li>Title, keyword, and description tools</li>
+              <li>Mobile-friendly dashboard</li>
+            </ul>
+            <a class="button button-secondary button-full" href="#generator">Start Free</a>
+          </article>
 
-<label>Category</label>
+          <article class="pricing-card featured">
+            <p class="plan-name">Growth</p>
+            <h3>$12<span>/month</span></h3>
+            <p class="plan-copy">For active Etsy shops that publish listings every week.</p>
+            <ul class="plan-features">
+              <li>Unlimited generations</li>
+              <li>Saved listing ideas</li>
+              <li>Priority templates for seasonal products</li>
+            </ul>
+            <a class="button button-primary button-full" href="#generator">Choose Growth</a>
+          </article>
 
-<select>
-<option>Jewelry</option>
-<option>Home Decor</option>
-<option>Clothing</option>
-<option>Digital Product</option>
-<option>Other</option>
-</select>
+          <article class="pricing-card">
+            <p class="plan-name">Pro</p>
+            <h3>$29<span>/month</span></h3>
+            <p class="plan-copy">For teams managing multiple product lines and stores.</p>
+            <ul class="plan-features">
+              <li>Everything in Growth</li>
+              <li>Brand voice presets</li>
+              <li>Team collaboration access</li>
+            </ul>
+            <a class="button button-secondary button-full" href="#generator">Talk to Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
 
+  <footer class="site-footer" id="footer">
+    <div class="wrapper footer-content">
+      <div>
+        <a href="#top" class="logo footer-logo">EtsyMate AI</a>
+        <p>AI listing support for sellers who want faster, smarter product copy.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#generator">Generator</a>
+        <a href="#pricing">Pricing</a>
+        <a href="mailto:hello@etsymateai.com">hello@etsymateai.com</a>
+      </div>
+    </div>
+    <p class="footer-note">© 2026 EtsyMate AI. All rights reserved.</p>
+  </footer>
 
-<button onclick="generate()">
-Generate Free Listing
-</button>
-
-
-<div id="result"></div>
-
-
-</div>
-
-
-<div class="footer">
-© 2026 EtsyMate AI
-</div>
-
-
-</div>
-
-
-<script>
-
-function generate(){
-
-let product=document.getElementById("product").value;
-
-
-if(product==""){
-alert("Please enter a product name");
-return;
-}
-
-
-document.getElementById("result").innerHTML=
-
-`
-<div class="result">
-
-<h3>✨ AI Generated Title</h3>
-
-<p>
-Handmade ${product}, Unique Gift Idea, Premium Quality Product
-</p>
-
-
-<h3>🔍 SEO Keywords</h3>
-
-<p>
-${product}, handmade gift, Etsy shop, unique design, best seller
-</p>
-
-
-<h3>📝 Description</h3>
-
-<p>
-Discover this beautiful handmade ${product}. 
-Perfect for gifts and everyday use. 
-Created with care and attention to detail.
-</p>
-
-</div>
-`;
-
-}
-
-</script>
-
-
+  <script src="script.js"></script>
 </body>
 </html>
